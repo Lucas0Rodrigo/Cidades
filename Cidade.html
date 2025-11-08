@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidades</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('./Fotos/Fundo.jpg');
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .centralizado {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+            flex: 1;
+        }
+
+        .cidade {
+            background-color: rgb(100, 164, 88);
+            padding: 20px;
+            border-radius: 8px;
+            width: 300px;
+            text-align: center;
+            border: 2px solid black;
+        }
+
+        .botão {
+            width: 60%;
+            max-width: 100px;
+            height: 30px;
+            padding: 5px;
+            background-color: rgb(100, 164, 88);
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .botão-menos {
+            display: none;
+        }
+
+        input[type="checkbox"]:checked ~ .botão-mais {
+            display: none;
+        }
+
+        input[type="checkbox"]:checked ~ .botão-menos {
+            display: inline-block;
+        }
+
+        .info {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out, padding 0.5s ease-in-out;
+            padding: 0;
+            background-color: rgb(221, 221, 221);
+            border-radius: 5px;
+        }
+
+        input[type="checkbox"]:checked ~ .info {
+            max-height: 200px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="centralizado">
+
+        <div class="cidade">
+            <h2>Santos</h2>
+            <p>Santos é uma cidade portuária do estado de São Paulo</p>
+
+            <input type="checkbox" id="showSantos" style="display:none;">
+            <label class="botão botão-mais" for="showSantos">Ver mais</label>
+            <label class="botão botão-menos" for="showSantos">Ver menos</label>
+
+            <div class="info">
+                <p>Além de ser um importante porto, a cidade é conhecida por suas belas praias e vida noturna agitada.</p>
+                <img src="./Fotos/Santos.jpg" width="200" height="75">
+            </div>
+        </div>
+
+        <div class="cidade">
+            <h2>Niterói</h2>
+            <p>É uma das grandes cidades do estado do Rio de Janeiro</p>
+
+            <input type="checkbox" id="showNiteroi" style="display:none;">
+            <label class="botão botão-mais" for="showNiteroi">Ver mais</label>
+            <label class="botão botão-menos" for="showNiteroi">Ver menos</label>
+
+            <div class="info">
+                <p>Famosa por suas praias, Niterói também possui um grande patrimônio cultural e o Museu de Arte Contemporânea (MAC).</p>
+                <img src="./Fotos/Niterói.jpg" width="200" height="auto">
+            </div>
+        </div>
+
+        <div class="cidade">
+            <h2>Curitiba</h2>
+            <p>É a capital do estado do Paraná, na região sul do Brasil.</p>
+
+            <input type="checkbox" id="showCuritiba" style="display:none;">
+            <label class="botão botão-mais" for="showCuritiba">Ver mais</label>
+            <label class="botão botão-menos" for="showCuritiba">Ver menos</label>
+
+            <div class="info">
+                <p>Curitiba é conhecida por sua excelente qualidade de vida, parques e transporte público eficiente.</p>
+                <img src="./Fotos/Curitiba.jpg" width="200" height="auto">
+            </div>
+        </div>
+
+        <div class="cidade">
+            <h2>Paraty</h2>
+            <p>É uma cidade do Rio de Janeiro, famosa por seu centro histórico preservado.</p>
+
+            <input type="checkbox" id="showParaty" style="display:none;">
+            <label class="botão botão-mais" for="showParaty">Ver mais</label>
+            <label class="botão botão-menos" for="showParaty">Ver menos</label>
+
+            <div class="info">
+                <p>Cidade histórica com ruas de pedra, casarões coloniais e belas praias, famosa pela produção de cachaça artesanal.</p>
+                <img src="./Fotos/Paraty.jpg" width="200" height="auto">
+            </div>
+        </div>
+
+        <div class="cidade">
+            <h2>Gramado</h2>
+            <p>Localizada na Serra Gaúcha, famosa pelo clima europeu e turismo.</p>
+
+            <input type="checkbox" id="showGramado" style="display:none;">
+            <label class="botão botão-mais" for="showGramado">Ver mais</label>
+            <label class="botão botão-menos" for="showGramado">Ver menos</label>
+
+            <div class="info">
+                <p>Gramado encanta com sua arquitetura alpina, festivais e o famoso Natal Luz.</p>
+                <img src="./Fotos/Gramado.jpg" width="200" height="auto">
+            </div>
+        </div>
+
+        <div class="cidade">
+            <h2>Belo Horizonte</h2>
+            <p>A capital de Minas Gerais, famosa pela gastronomia e cultura.</p>
+
+            <input type="checkbox" id="showBH" style="display:none;">
+            <label class="botão botão-mais" for="showBH">Ver mais</label>
+            <label class="botão botão-menos" for="showBH">Ver menos</label>
+
+            <div class="info">
+                <p>Belo Horizonte é conhecida por sua culinária, bares e a Lagoa da Pampulha.</p>
+                <img src="./Fotos/BeloHorizonte.jpg" width="200" height="auto">
+            </div>
+        </div>
+
+        <div class="cidade">
+            <h2>Maragogi</h2>
+            <p>Conhecida como o Caribe brasileiro, no estado de Alagoas.</p>
+
+            <input type="checkbox" id="showMaragogi" style="display:none;">
+            <label class="botão botão-mais" for="showMaragogi">Ver mais</label>
+            <label class="botão botão-menos" for="showMaragogi">Ver menos</label>
+
+            <div class="info">
+                <p>Maragogi é famosa por suas piscinas naturais de águas cristalinas.</p>
+                <img src="./Fotos/Maragogi.jpg" width="200" height="auto">
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
